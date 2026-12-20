@@ -20,7 +20,7 @@ published, and to the dates of its decisions. "Worker" and "host" are the 4 host
 
 The English translations by Gemma 4 31B-it (`gemma4_bt/`) are published on Hugging Face as one dataset per source of
 original Dutch text, in the collection
-[Dutch back-translation (nl→en), Gemma 4](https://huggingface.co/collections/yhavinga/dutch-back-translation-nlen-gemma-4-6af71821b216382e74d50896).
+[English→Dutch Back-Translation Datasets (Gemma 4)](https://huggingface.co/collections/yhavinga/englishdutch-back-translation-datasets-gemma-4-6af71821b216382e74d50896).
 Each dataset card describes the selection from that source, the scores, the license and the known limitations of the
 pairs. They contain the original Dutch passages, Gemma 4's English (`en`), the Gemma 4 round-trip (`nl_back`, `chrf`)
 and checks, with no TranslateGemma columns. The license of each is that of its source; Gemma 4 is under the Apache
@@ -28,11 +28,11 @@ License 2.0.
 
 | dataset | Dutch source | license |
 |---|---|---|
-| [yhavinga/fineweb-2-nl-en-gemma4](https://huggingface.co/datasets/yhavinga/fineweb-2-nl-en-gemma4) | web text of `.nl` and `.be` domains (FineWeb-2 `nld_Latn`) | ODC-By 1.0 |
-| [yhavinga/handelingen-tweede-kamer-nl-en-gemma4](https://huggingface.co/datasets/yhavinga/handelingen-tweede-kamer-nl-en-gemma4) | debates of the Tweede Kamer (`yhavinga/dutch-handelingen-modern`), with the speaking turns before a passage as context (config `context_turns`) | CC0 1.0 |
-| [yhavinga/openraadsinformatie-nl-en-gemma4](https://huggingface.co/datasets/yhavinga/openraadsinformatie-nl-en-gemma4) | documents of municipal, provincial and water-board councils (GPT-NL collection `openraadsinformatie`) | CC BY 4.0 |
-| [yhavinga/rijksoverheid-websites-nl-en-gemma4](https://huggingface.co/datasets/yhavinga/rijksoverheid-websites-nl-en-gemma4) | websites of the Dutch central government (GPT-NL collection `dienst_publiek_en_communicatie`) | CC BY 4.0 |
-| [yhavinga/rechtspraak-nl-en-gemma4](https://huggingface.co/datasets/yhavinga/rechtspraak-nl-en-gemma4) | court rulings of uitspraken.rechtspraak.nl (GPT-NL collection `de_rechtspraak`) | CC BY 4.0 |
+| [yhavinga/fineweb-2-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/fineweb-2-bt-en-nl-gemma4) | web text of `.nl` and `.be` domains (FineWeb-2 `nld_Latn`) | ODC-By 1.0 |
+| [yhavinga/handelingen-tweede-kamer-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/handelingen-tweede-kamer-bt-en-nl-gemma4) | debates of the Tweede Kamer (`yhavinga/dutch-handelingen-modern`), with the speaking turns before a passage as context (config `context_turns`) | CC0 1.0 |
+| [yhavinga/openraadsinformatie-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/openraadsinformatie-bt-en-nl-gemma4) | documents of municipal, provincial and water-board councils (GPT-NL collection `openraadsinformatie`) | CC BY 4.0 |
+| [yhavinga/rijksoverheid-websites-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/rijksoverheid-websites-bt-en-nl-gemma4) | websites of the Dutch central government (GPT-NL collection `dienst_publiek_en_communicatie`) | CC BY 4.0 |
+| [yhavinga/rechtspraak-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/rechtspraak-bt-en-nl-gemma4) | court rulings of uitspraken.rechtspraak.nl (GPT-NL collection `de_rechtspraak`) | CC BY 4.0 |
 
 The earlier TranslateGemma 27B back-translation datasets (`*-nl-backtranslated-en`) were retired because their English
 was too wordy and caused compression when used for English→Dutch training.

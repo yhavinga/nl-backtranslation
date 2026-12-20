@@ -97,13 +97,13 @@ PARTS = {
     "dpc": ("dpc", "data"),
     "rechtspraak": ("rechtspraak", "data"),
 }
-# The round trip's input: the published -gemma4 datasets (step 3 with --standalone), same keys, layout and rows
+# The round trip's input: the published -bt-en-nl-gemma4 datasets (step 3 with --standalone), same keys, layout and rows
 ROUNDTRIP_SOURCES = {
-    "handelingen": ("yhavinga/handelingen-tweede-kamer-nl-en-gemma4", "6684cf1e46fa0f967d897fe99fe3cee14a717f23"),
-    "raad": ("yhavinga/openraadsinformatie-nl-en-gemma4", "1e04772378dd007320e3253d982d25115dab4c84"),
-    "dpc": ("yhavinga/rijksoverheid-websites-nl-en-gemma4", "8772802c64b1264d67b15cb3f8c4f71b94120e09"),
-    "rechtspraak": ("yhavinga/rechtspraak-nl-en-gemma4", "6a8e1a82d8af0330a5d5b04113a06c1be3d336e2"),
-    "fineweb": ("yhavinga/fineweb-2-nl-en-gemma4", "2d2e36d0dc0543201b09be0b20fbc30d45d5446a"),
+    "handelingen": ("yhavinga/handelingen-tweede-kamer-bt-en-nl-gemma4", "6684cf1e46fa0f967d897fe99fe3cee14a717f23"),
+    "raad": ("yhavinga/openraadsinformatie-bt-en-nl-gemma4", "1e04772378dd007320e3253d982d25115dab4c84"),
+    "dpc": ("yhavinga/rijksoverheid-websites-bt-en-nl-gemma4", "8772802c64b1264d67b15cb3f8c4f71b94120e09"),
+    "rechtspraak": ("yhavinga/rechtspraak-bt-en-nl-gemma4", "6a8e1a82d8af0330a5d5b04113a06c1be3d336e2"),
+    "fineweb": ("yhavinga/fineweb-2-bt-en-nl-gemma4", "2d2e36d0dc0543201b09be0b20fbc30d45d5446a"),
 }
 RT_MODEL = "gemma4-31b-rt"
 # The decode limit of a passage's class must hold its original Dutch (Gemma 4 tokens) this many times over
