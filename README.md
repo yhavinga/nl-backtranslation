@@ -9,18 +9,21 @@ TranslateGemma's English is wordier than a human translation (a median of 0.968 
 271,710 passages, against about 1.06 for human translations), and a translator trained on it learns to compress.
 `gemma4_bt/` therefore translates the same 271,710 Dutch passages (plus 21,812 longer passages of 513–2,048 tokens) into
 English with Gemma 4 31B-it and a prompt chosen by a rule fixed in advance (see
-[Gemma 4 back-translation](#gemma-4-back-translation)). Its output is published as five datasets of its own; the
-earlier TranslateGemma datasets on Hugging Face were retired and removed, while the TranslateGemma pipeline stays in
-this repository for reference.
+[Gemma 4 back-translation](#gemma-4-back-translation)). The four public-sector datasets are published on Hugging Face
+(the FineWeb-2 web-text slice is kept private so third-party web text is not redistributed); the earlier
+TranslateGemma datasets on Hugging Face were retired and removed, while the TranslateGemma pipeline stays in this
+repository for reference.
 
 The comments in the code refer to the design of the experiment the pairs were made for ("design §3"), which is not
 published, and to the dates of its decisions. "Worker" and "host" are the 4 hosts of a TPU v4-32.
 
 ## Published datasets
 
-The English translations by Gemma 4 31B-it (`gemma4_bt/`) are published on Hugging Face as one dataset per source of
-original Dutch text, in the collection
-[English→Dutch Back-Translation Datasets (Gemma 4)](https://huggingface.co/collections/yhavinga/englishdutch-back-translation-datasets-gemma-4-6af71821b216382e74d50896).
+The English translations by Gemma 4 31B-it (`gemma4_bt/`) for the four public-sector sources of original Dutch text are
+published on Hugging Face in the collection
+[English→Dutch Back-Translation Datasets (Gemma 4)](https://huggingface.co/collections/yhavinga/englishdutch-back-translation-datasets-gemma-4-6af71821b216382e74d50896);
+the FineWeb-2 slice is not publicly hosted to avoid redistributing third-party web text, and can be reproduced locally
+from `HuggingFaceFW/fineweb-2` with the pipeline below.
 Each dataset card describes the selection from that source, the scores, the license and the known limitations of the
 pairs. They contain the original Dutch passages, Gemma 4's English (`en`), the Gemma 4 round-trip (`nl_back`, `chrf`)
 and checks, with no TranslateGemma columns. The license of each is that of its source; Gemma 4 is under the Apache
@@ -28,7 +31,6 @@ License 2.0.
 
 | dataset | Dutch source | license |
 |---|---|---|
-| [yhavinga/fineweb-2-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/fineweb-2-bt-en-nl-gemma4) | web text of `.nl` and `.be` domains (FineWeb-2 `nld_Latn`) | ODC-By 1.0 |
 | [yhavinga/handelingen-tweede-kamer-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/handelingen-tweede-kamer-bt-en-nl-gemma4) | debates of the Tweede Kamer (`yhavinga/dutch-handelingen-modern`), with the speaking turns before a passage as context (config `context_turns`) | CC0 1.0 |
 | [yhavinga/openraadsinformatie-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/openraadsinformatie-bt-en-nl-gemma4) | documents of municipal, provincial and water-board councils (GPT-NL collection `openraadsinformatie`) | CC BY 4.0 |
 | [yhavinga/rijksoverheid-websites-bt-en-nl-gemma4](https://huggingface.co/datasets/yhavinga/rijksoverheid-websites-bt-en-nl-gemma4) | websites of the Dutch central government (GPT-NL collection `dienst_publiek_en_communicatie`) | CC BY 4.0 |
